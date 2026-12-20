@@ -13,7 +13,7 @@ We teach people to use technology by making something real, and we share free to
 
 | Tool | What it does |
 |---|---|
-| [Anergy Open AI Toolkit](https://github.com/AnergyPanda/anergy-open-ai-toolkit) | Turns a short video into 3D motion in your own Google Colab. Traditional Chinese, Simplified Chinese and English |
+| [Anergy Open AI Toolkit](https://github.com/AnergyPanda/anergy-open-ai-toolkit) | Two tools for your own Google Colab: turn a short video into 3D motion, or follow an object in a video. Traditional Chinese, Simplified Chinese and English. [See them with videos](https://www.anergyacademy.com/en/toolkit/) |
 
 ## Who we are
 
