@@ -1,5 +1,9 @@
 # Anergy Academy · Panda Ocean
 
+![Eight AnergyPanda cartoon characters in a row](https://raw.githubusercontent.com/AnergyPanda/.github/main/profile/characters.jpg)
+
+*Characters made with AI.*
+
 We teach people to use technology by making something real, and we share free tools for learning.
 
 我們以動手完成的成果教授科技，並分享免費學習工具。<br>
